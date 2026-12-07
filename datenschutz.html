@@ -3,77 +3,153 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="referrer" content="no-referrer">
-  <title>Datenschutzerklärung für Yalp</title>
-  <link rel="alternate" hreflang="en" href="privacy.html">
+  <title>MicTwist – Datenschutzerklärung</title>
   <style>
-    :root { color-scheme: light dark; }
-    body { font: 1rem/1.65 system-ui, sans-serif; margin: 0; }
-    main { max-width: 70ch; margin: 0 auto; padding: 2rem 1.25rem 3rem; }
-    h1, h2 { line-height: 1.25; }
-    h2 { margin-top: 2rem; }
-    address { font-style: normal; }
-    a { overflow-wrap: anywhere; }
+    :root { color-scheme: light dark; --fg: #151515; --muted: #666; --bg: #ffffff; --link: #0a66c2; --border: #e6e6e6; }
+    @media (prefers-color-scheme: dark) { :root { --fg: #f5f5f5; --muted: #aaa; --bg: #0b0b0c; --link: #7ab7ff; --border: #2a2a2d; } }
+    body { margin: 0; font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--fg); }
+    main { max-width: 860px; margin: 0 auto; padding: 40px 22px 64px; }
+    h1 { font-size: 34px; line-height: 1.15; margin: 0 0 8px; padding-bottom: 14px; border-bottom: 1px solid var(--border); }
+    h2 { font-size: 22px; line-height: 1.25; margin-top: 34px; }
+    h3 { font-size: 18px; margin-top: 22px; }
+    a { color: var(--link); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    ul { padding-left: 22px; }
+    .lang { color: var(--muted); font-size: 14px; margin: 0 0 20px; }
   </style>
 </head>
 <body>
 <main>
-  <nav aria-label="Sprache"><a href="privacy.html" hreflang="en" lang="en">English</a></nav>
-  <header>
-    <h1>Datenschutzerklärung für Yalp</h1>
-    <p>Stand vom <time datetime="2026-12-07">7. Dezember 2026</time></p>
-    <p>Diese Erklärung gilt für die iPhone-App Yalp und für diese Datenschutzseiten. Yalp ist ein lokales Sprachspiel. Aufnahmen werden auf dem iPhone verarbeitet und bleiben auf dem Gerät. Du kannst ohne App-Konto spielen. Die App verwendet keine Werbung, keine Analyse-SDKs und kein appübergreifendes Tracking.</p>
-  </header>
+  <p class="lang"><a href="privacy.html" lang="en">English version</a></p>
+  <h1>Datenschutzerklärung für MicTwist</h1>
 
-  <section>
-    <h2>Wer für die Verarbeitung verantwortlich ist</h2>
-    <address>
-      [VOLLSTÄNDIGER NAME ODER FIRMENNAME]<br>
-      [STRASSE UND HAUSNUMMER]<br>
-      [POSTLEITZAHL UND ORT]<br>
-      [LAND]<br>
-      <a href="mailto:webvitalsoftware@gmail.com">webvitalsoftware@gmail.com</a>
-    </address>
-  </section>
+  <h2>§ 1 Verantwortlicher</h2>
+  <p>Verantwortlich im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:</p>
+  <p>
+    Moritz Stieber / WebVital<br>
+    Immenhofer Str. 30A<br>
+    70180 Stuttgart<br>
+    Deutschland<br>
+    E-Mail: <a href="mailto:webvitalsoftware@gmail.com">webvitalsoftware@gmail.com</a>
+  </p>
 
-  <section>
-    <h2>Mikrofon und Sprachaufnahmen</h2>
-    <p>iOS fragt dich nach der Mikrofonfreigabe. Die App nimmt erst auf, wenn die Aufnahmetaste im Spiel gedrückt wird. Eine Aufnahme dauert bis zu etwa acht Sekunden. Yalp verwendet sie für die Wiedergabe im Spiel, auch rückwärts und in bearbeiteter Form. Die Mitspielenden vor Ort können die Aufnahmen während des Spiels anhören. Bitte starte eine Aufnahme nur, wenn die Personen, deren Stimmen aufgenommen werden, damit einverstanden sind.</p>
-    <p>Die Aufnahmen und ihre verarbeiteten Fassungen liegen in einem temporären Verzeichnis auf dem iPhone. Die App löscht die Clips im regulären Spielablauf nach der Auswertung des jeweiligen Zuges und beim Verlassen des Spiels. Nach einem unerwarteten Abbruch räumt die App beim nächsten Start verbliebene Dateien auf. Die App lädt die Aufnahmen weder zu uns noch zu Drittanbietern hoch.</p>
-    <p>Soweit wir für die Verarbeitung personenbezogener Daten bei dieser Funktion verantwortlich sind, stützen wir sie auf die Einwilligung der aufgenommenen Person nach Art. 6 Abs. 1 lit. a DSGVO. Du kannst das Mikrofon jederzeit unter <strong>Einstellungen → Datenschutz &amp; Sicherheit → Mikrofon</strong> für Yalp deaktivieren und eine laufende Aufnahme stoppen. Ohne Freigabe sind neue Aufnahmen und damit die Aufnahmefunktion des Spiels nicht möglich. Der Widerruf wirkt für die Zukunft.</p>
-  </section>
+  <h2>§ 2 Geltungsbereich</h2>
+  <p>Diese Datenschutzerklärung gilt für die iOS-App <strong>MicTwist</strong> sowie für diese Datenschutz-Webseite. Sie informiert darüber, welche Daten bei der Nutzung der App und beim Aufruf dieser Webseite verarbeitet werden.</p>
 
-  <section>
-    <h2>Spieldaten und Einstellungen auf dem iPhone</h2>
-    <p>Die App speichert Einstellungen wie Sprache, Rundenzahl, Schwierigkeitsgrad, Ton und Haptik sowie den Stand der Einführung und lokale Spielzähler. Freiwillig eingegebene Spieler-, Team- und Mitgliedsnamen bleiben für spätere Spiele im App-Speicher. Mitspielende können solche Namen bei der Einrichtung eingeben. Spitznamen genügen. Du kannst die angezeigten Namen in der Spielvorbereitung ändern oder entfernen. Eigene Spielwörter und Spielstände verwendet die App im laufenden Spiel.</p>
-    <p>Den Pro-Status merkt sich die App lokal. Die Zahl der begonnenen Gratispartien speichert sie zusätzlich im iOS-Schlüsselbund. Dort kann dieser Zahlenwert auch nach dem Löschen und erneuten Installieren der App erhalten bleiben. Er dient dazu, das Gratislimit konsistent anzuwenden. Andere dauerhaft gespeicherte Spieleinstellungen bleiben im App-Speicher, bis du sie änderst oder den App-Speicher durch Löschen der App entfernst. System-Backups richten sich nach deinen Apple-Einstellungen.</p>
-    <p>Soweit diese Angaben personenbezogen sind, stützen wir die Verarbeitung für die von dir angeforderten Funktionen auf Art. 6 Abs. 1 lit. b DSGVO. Für die Wiederverwendung freiwilliger Namen und die konsistente Anwendung des Gratislimits stützen wir uns ergänzend auf Art. 6 Abs. 1 lit. f DSGVO. Unsere berechtigten Interessen sind eine einfache Spielvorbereitung und die Durchsetzung des vorgesehenen Gratisumfangs. In Deutschland gilt für den Zugriff auf das Endgerät zusätzlich § 25 TDDDG. Die Ausnahme nach § 25 Abs. 2 Nr. 2 TDDDG greift, soweit die Speicherung oder der Zugriff für eine ausdrücklich gewünschte Funktion unbedingt erforderlich ist.</p>
-  </section>
+  <h2>§ 3 Überblick</h2>
+  <p>MicTwist ist ein Partyspiel, das ihr gemeinsam an einem iPhone spielt: Eine Person spricht ein Wort ins Mikrofon, die App spielt es rückwärts ab, eine andere Person macht das Rückwärts-Kauderwelsch nach und versucht anschließend, das ursprüngliche Wort zu erraten.</p>
+  <ul>
+    <li>Sprachaufnahmen werden ausschließlich auf deinem Gerät verarbeitet und nach jeder Runde gelöscht.</li>
+    <li>Es gibt kein Benutzerkonto und keinen eigenen Server des Entwicklers.</li>
+    <li>Die App enthält keine Werbung, keine Analyse- oder Tracking-SDKs und kein appübergreifendes Tracking.</li>
+  </ul>
 
-  <section>
-    <h2>In-App-Kauf und Wiederherstellung über Apple</h2>
-    <p>Der optionale Pro-Zugang ist ein einmaliger In-App-Kauf im App Store. Apple verarbeitet die Zahlung und die Daten deines Apple Accounts in eigener Verantwortung. Die App nutzt Apple StoreKit, um beim Start Produktinformationen und den vorhandenen Kaufstatus abzurufen sowie einen Kauf oder seine Wiederherstellung abzuwickeln. Dafür verarbeitet die App von Apple bereitgestellte Transaktionsinformationen, insbesondere die Produktkennung und den Berechtigungsstatus. Sie speichert den Pro-Status lokal als Ja-oder-Nein-Wert. Wir erhalten über StoreKit keine Zahlungsdaten oder Zugangsdaten zu deinem Apple Account.</p>
-    <p>Für die Kaufabwicklung, Freischaltung und Wiederherstellung ist Art. 6 Abs. 1 lit. b DSGVO die Rechtsgrundlage. Apple bestimmt die Speicherdauer seiner eigenen App-Store-Daten. Für Personen im EWR nennt Apple Distribution International Limited in Irland als Verantwortlichen und Standardvertragsklauseln für internationale Übermittlungen. <a href="https://www.apple.com/legal/privacy/data/de/app-store/">App Store und Datenschutz</a> · <a href="https://www.apple.com/legal/privacy/de-ww/">Apple-Datenschutzrichtlinie</a></p>
-  </section>
+  <h2>§ 4 Rechtsgrundlagen</h2>
+  <p>Die Verarbeitung deiner Daten erfolgt auf folgenden Rechtsgrundlagen:</p>
+  <ul>
+    <li>Art. 6 Abs. 1 lit. a DSGVO, soweit du eine iOS-Berechtigung freiwillig erteilst, insbesondere den Zugriff auf das Mikrofon.</li>
+    <li>Art. 6 Abs. 1 lit. b DSGVO, soweit die Verarbeitung erforderlich ist, um die Funktionen der App und einen Kauf bereitzustellen.</li>
+    <li>Art. 6 Abs. 1 lit. f DSGVO, soweit wir ein berechtigtes Interesse an der Beantwortung von Anfragen und an einer fairen Begrenzung der kostenlosen Spiele haben.</li>
+  </ul>
+  <p>Für das Speichern von Informationen auf deinem Gerät und den Zugriff darauf gilt zusätzlich § 25 des Telekommunikation-Digitale-Dienste-Datenschutz-Gesetzes (TDDDG). MicTwist speichert nur Informationen, die unbedingt erforderlich sind, um die von dir ausdrücklich gewünschten Funktionen der App bereitzustellen (§ 25 Abs. 2 Nr. 2 TDDDG).</p>
 
-  <section>
-    <h2>Kontakt und Support</h2>
-    <p>Wenn du uns per E-Mail kontaktierst, verarbeiten wir deine E-Mail-Adresse, den Inhalt deiner Anfrage und Angaben, die du uns freiwillig mitteilst. Die Kontaktfunktion in der App öffnet dein E-Mail-Programm. Du entscheidest dort, ob du eine Nachricht sendest. Unser Postfach wird von Google über Gmail bereitgestellt. Für den Verbraucherdienst Gmail nennt Google für den EWR Google Ireland Limited als Verantwortlichen für seine eigene Verarbeitung. Google kann Daten auch außerhalb des EWR verarbeiten und nennt dafür unter anderem das EU-US Data Privacy Framework und Standardvertragsklauseln. <a href="https://policies.google.com/privacy?hl=de">Google-Datenschutzerklärung</a> · <a href="https://policies.google.com/privacy/frameworks?hl=de">Informationen von Google zu internationalen Übermittlungen</a></p>
-    <p>Wir verwenden die Angaben zur Bearbeitung deiner Nachricht. Bei Anfragen zu Kauf oder Vertrag gilt Art. 6 Abs. 1 lit. b DSGVO. Im Übrigen gilt Art. 6 Abs. 1 lit. f DSGVO aufgrund unseres Interesses, Fragen zu beantworten und Support zu leisten. Wir speichern die Korrespondenz so lange, wie dies zur Bearbeitung und für erforderliche Rückfragen nötig ist. Danach löschen wir sie, sofern und sobald keine gesetzlichen Aufbewahrungspflichten oder die erforderliche Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen eine längere Speicherung rechtfertigen.</p>
-  </section>
+  <h2>§ 5 Mikrofon und Sprachaufnahmen</h2>
+  <h3>Mikrofonzugriff</h3>
+  <p>MicTwist fragt über iOS nach Zugriff auf das Mikrofon. Ohne diesen Zugriff kann die App keine Wörter aufnehmen und das Spiel nicht gespielt werden. Eine Aufnahme startet erst, wenn du im Spiel auf die Aufnahmetaste tippst, und endet beim erneuten Tippen bzw. spätestens nach etwa acht Sekunden.</p>
 
-  <section>
-    <h2>Besuch dieser Datenschutzseiten</h2>
-    <p>Diese Seiten werden über GitHub Pages bereitgestellt. Beim Abruf empfängt GitHub technische Verbindungsdaten wie deine IP-Adresse. GitHub protokolliert und speichert IP-Adressen zu Sicherheitszwecken. Diese Seiten enthalten statisches HTML und eingebettete Formatierung. Sie verwenden selbst keine Cookies, Analysewerkzeuge oder extern eingebundenen Medien.</p>
-    <p>Rechtsgrundlage für die Bereitstellung dieser Seiten ist Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes Interesse ist, die Datenschutzhinweise öffentlich und sicher bereitzustellen. Die Speicherdauer der von GitHub geführten Protokolle richtet sich nach den Regeln von GitHub. GitHub nennt GitHub B.V. in den Niederlanden und GitHub, Inc. in den USA in seiner Datenschutzerklärung. Für internationale Übermittlungen verweist GitHub unter anderem auf das EU-US Data Privacy Framework. Dort findest du auch weitere Angaben zu Speicherdauer und Übermittlungen. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages und IP-Protokolle</a> · <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a></p>
-  </section>
+  <h3>Verarbeitung der Aufnahmen</h3>
+  <p>Die App verwendet die Aufnahme, um sie während des Spiels abzuspielen, auch rückwärts, verlangsamt oder lautstärkeangepasst. Die anderen Mitspielenden hören diese Aufnahmen während des Spiels. Bitte nimm nur Personen auf, die damit einverstanden sind.</p>
+  <p>Aufnahmen und bearbeitete Kopien werden in einem temporären Ordner auf deinem iPhone gespeichert. Die App löscht sie, sobald eine Runde gewertet ist und wenn du das Spiel verlässt. Sollte die App unerwartet beendet werden, entfernt sie verbliebene Dateien beim nächsten Start. Aufnahmen werden weder an uns noch an Dritte übertragen und nicht dauerhaft gespeichert.</p>
 
-  <section>
-    <h2>Deine Datenschutzrechte</h2>
-    <p>Unter den jeweiligen gesetzlichen Voraussetzungen hast du das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit nach Art. 15 bis 20 DSGVO. Wenn wir Daten aufgrund einer Einwilligung verarbeiten, kannst du diese jederzeit mit Wirkung für die Zukunft widerrufen. Du kannst dich nach Art. 77 DSGVO bei einer Datenschutzaufsichtsbehörde beschweren, insbesondere an deinem Aufenthalts- oder Arbeitsort oder am Ort des mutmaßlichen Verstoßes. <a href="https://www.edpb.europa.eu/about-edpb/our-members_en">Übersicht der Datenschutzaufsichtsbehörden in der EU und im EWR</a></p>
-    <p><strong>Widerspruchsrecht nach Art. 21 DSGVO.</strong> Soweit wir Daten aufgrund berechtigter Interessen verarbeiten, kannst du aus Gründen, die sich aus deiner besonderen Situation ergeben, jederzeit widersprechen.</p>
-    <p>Für Anfragen zu deinen Rechten oder zu Schutzmaßnahmen für internationale Übermittlungen erreichst du uns unter <a href="mailto:webvitalsoftware@gmail.com">webvitalsoftware@gmail.com</a>. Für Daten, die Apple, Google oder GitHub in eigener Verantwortung verarbeiten, kannst du dich auch direkt an den jeweiligen Dienst wenden.</p>
-  </section>
+  <h3>Widerruf</h3>
+  <p>Du kannst den Mikrofonzugriff jederzeit unter Einstellungen → Datenschutz &amp; Sicherheit → Mikrofon widerrufen. Die Rechtmäßigkeit der bis zum Widerruf erfolgten Verarbeitung bleibt davon unberührt.</p>
+
+  <h2>§ 6 Lokale Speicherung auf deinem Gerät</h2>
+  <p>MicTwist speichert folgende Informationen im Speicher der App auf deinem iPhone:</p>
+  <ul>
+    <li>Einstellungen, z. B. Rundenzahl, Schwierigkeitsgrad, Sprache der Wörter, Ton und Vibration</li>
+    <li>ob die Einführung bereits angezeigt wurde</li>
+    <li>optional eingegebene Spieler-, Team- und Mitgliedernamen, damit du sie beim nächsten Spiel nicht erneut eintippen musst (Spitznamen genügen; du kannst sie im Spiel-Setup jederzeit ändern oder entfernen)</li>
+    <li>die Anzahl gestarteter kostenloser Spiele und abgeschlossener Spiele</li>
+    <li>ob MicTwist Pro freigeschaltet ist (als Ja/Nein-Wert, damit die App auch offline funktioniert)</li>
+  </ul>
+  <p>Eigene Wörter und Punktestände werden nur für das laufende Spiel verwendet und nicht gespeichert. Alle genannten Daten bleiben auf deinem Gerät, bis du sie in der App änderst oder die App löschst. Beim Löschen der App werden sie entfernt. Ob Daten in Gerätebackups enthalten sind, richtet sich nach deinen iCloud- bzw. Backup-Einstellungen.</p>
+
+  <h2>§ 7 Kostenlose Spiele und Download-Datum</h2>
+  <p>Du kannst MicTwist kostenlos ausprobieren. Die kostenlosen Spiele gelten innerhalb der ersten Tage nach dem ersten Download der App. Dazu liest die App beim Start über Apples StoreKit-Framework das von Apple signierte Datum, an dem die App mit deinem Apple Account erstmals aus dem App Store geladen wurde, und vergleicht es auf deinem Gerät mit dem aktuellen Datum.</p>
+  <p>Dieses Datum wird von Apple bereitgestellt und weder an uns noch an Dritte übermittelt. Es dient allein dazu, die kostenlosen Spiele fair zu begrenzen, auch wenn die App gelöscht und neu installiert wird. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO sowie Art. 6 Abs. 1 lit. f DSGVO; unser berechtigtes Interesse liegt darin, die kostenlose Testmöglichkeit wie angeboten bereitzustellen.</p>
+
+  <h2>§ 8 In-App-Kauf über Apple</h2>
+  <p>MicTwist Pro ist ein optionaler, einmaliger In-App-Kauf ohne Abonnement. Kauf, Zahlung und Wiederherstellung werden über den Apple App Store abgewickelt. Apple verarbeitet dabei die Daten deines Apple Accounts in eigener Verantwortung. Wir erhalten keine Zahlungsdaten und keine Zugangsdaten deines Apple Accounts.</p>
+  <p>Die App nutzt Apples StoreKit-Framework, um Produktinformationen und den Preis abzurufen, Käufe und Wiederherstellungen durchzuführen und beim Start zu prüfen, ob MicTwist Pro freigeschaltet ist. Dabei werden insbesondere die Produktkennung und der Kaufstatus verwendet. Ein Drittanbieter für die Kaufverwaltung wird nicht eingesetzt.</p>
+  <p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO. Weitere Informationen findest du in der Datenschutzerklärung von Apple: <a href="https://www.apple.com/legal/privacy/de-ww/" target="_blank" rel="noopener">https://www.apple.com/legal/privacy/de-ww/</a></p>
+
+  <h2>§ 9 App-Bewertungen und Weiterempfehlen</h2>
+  <p>MicTwist kann den systemeigenen Bewertungsdialog von Apple anzeigen. Wenn du eine Bewertung abgibst, wird diese direkt von Apple verarbeitet. Wir erhalten keinen Zugriff auf nicht öffentlich sichtbare Bewertungsdaten.</p>
+  <p>Über „Freunden empfehlen“ öffnet die App das iOS-Teilen-Menü mit einem Link zum App Store. Was du wie und mit wem teilst, entscheidest du selbst in der jeweiligen App; MicTwist erhält darüber keine Informationen.</p>
+
+  <h2>§ 10 Support und Kontaktaufnahme</h2>
+  <p>Wenn du uns per E-Mail kontaktierst, verarbeiten wir deine E-Mail-Adresse, deine Nachricht und gegebenenfalls weitere Informationen, die du freiwillig mitteilst. Die Funktion „Feedback senden“ öffnet lediglich deine E-Mail-App; ob du eine Nachricht sendest, entscheidest du selbst. Die Verarbeitung erfolgt zur Bearbeitung deiner Anfrage. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, soweit es um einen Kauf geht, im Übrigen Art. 6 Abs. 1 lit. f DSGVO.</p>
+  <p>Für E-Mail-Zustellung und Postfach-Hosting eingesetzte Dienstleister, insbesondere Google/Gmail bei Kontaktaufnahme über unsere Gmail-Adresse, können technische Kommunikationsdaten und Nachrichteninhalte nach ihren eigenen Datenschutzpraktiken verarbeiten: <a href="https://policies.google.com/privacy?hl=de" target="_blank" rel="noopener">https://policies.google.com/privacy</a></p>
+
+  <h2>§ 11 Keine Werbung, kein Tracking, keine Nutzungsanalyse</h2>
+  <p>MicTwist enthält keine Werbung, keine Werbe- oder Analyse-SDKs Dritter und keine Absturz- oder Nutzungsanalyse von Drittanbietern. Es werden keine Nutzungsprofile erstellt und es findet kein appübergreifendes Tracking statt. Eine App-Tracking-Transparency-Abfrage ist daher nicht erforderlich.</p>
+  <p>Sollten künftig zusätzliche Analyse-, Werbe- oder Tracking-Dienste eingebunden werden, wird diese Datenschutzerklärung entsprechend aktualisiert.</p>
+
+  <h2>§ 12 Drittanbieter und Empfänger</h2>
+  <p>Personenbezogene Daten können, soweit erforderlich, durch folgende Anbieter verarbeitet werden:</p>
+  <ul>
+    <li>Apple Inc. bzw. verbundene Apple-Unternehmen für App Store, In-App-Kauf, Download-Datum und iOS-Systemfunktionen</li>
+    <li>GitHub, Inc. für das Hosting dieser Datenschutz-Webseite</li>
+    <li>E-Mail-Dienstleister, einschließlich Google/Gmail, soweit du uns per E-Mail kontaktierst</li>
+  </ul>
+  <p>Eine Weitergabe oder ein Verkauf deiner Daten oder Sprachaufnahmen an Dritte findet nicht statt.</p>
+
+  <h2>§ 13 Übermittlung in Drittländer</h2>
+  <p>Im Rahmen der Nutzung von Apple, GitHub und E-Mail-Dienstleistern kann eine Verarbeitung personenbezogener Daten in Ländern außerhalb der Europäischen Union bzw. des Europäischen Wirtschaftsraums stattfinden, insbesondere in den USA. Soweit erforderlich, erfolgt eine solche Übermittlung auf Grundlage geeigneter Garantien im Sinne der Art. 44 ff. DSGVO, insbesondere Angemessenheitsbeschlüssen der Europäischen Kommission, dem EU-US Data Privacy Framework oder Standardvertragsklauseln.</p>
+
+  <h2>§ 14 Bereitstellung dieser Webseite über GitHub Pages</h2>
+  <p>Diese Datenschutzerklärung wird über GitHub Pages bereitgestellt. Beim Aufruf dieser Webseite verarbeitet GitHub als Hosting-Anbieter technische Zugriffsdaten, z. B. IP-Adresse, Zeitpunkt des Abrufs, Browserinformationen und angeforderte Datei, um die Webseite auszuliefern, abzusichern und den Betrieb zu ermöglichen. Die Seite selbst verwendet keine Cookies, keine Analyse und keine eingebundenen Inhalte Dritter.</p>
+  <p>Weitere Informationen findest du in der Datenschutzerklärung von GitHub: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement</a></p>
+
+  <h2>§ 15 Speicherdauer</h2>
+  <p>Sprachaufnahmen werden nach jeder Runde, spätestens beim nächsten App-Start gelöscht.</p>
+  <p>Lokal gespeicherte App-Daten bleiben auf deinem Gerät, bis du sie änderst oder die App löschst.</p>
+  <p>Support-Anfragen werden nur so lange gespeichert, wie dies zur Bearbeitung deiner Anfrage und zur Erfüllung gesetzlicher Aufbewahrungspflichten erforderlich ist.</p>
+  <p>Informationen zu Käufen speichert Apple entsprechend den eigenen Richtlinien.</p>
+
+  <h2>§ 16 Deine Rechte</h2>
+  <p>Du hast nach Maßgabe der gesetzlichen Vorschriften folgende Rechte:</p>
+  <ul>
+    <li>Auskunft über die verarbeiteten personenbezogenen Daten gemäß Art. 15 DSGVO</li>
+    <li>Berichtigung unrichtiger Daten gemäß Art. 16 DSGVO</li>
+    <li>Löschung personenbezogener Daten gemäß Art. 17 DSGVO</li>
+    <li>Einschränkung der Verarbeitung gemäß Art. 18 DSGVO</li>
+    <li>Datenübertragbarkeit gemäß Art. 20 DSGVO</li>
+    <li>Widerspruch gegen bestimmte Verarbeitungen gemäß Art. 21 DSGVO</li>
+    <li>Widerruf erteilter Einwilligungen mit Wirkung für die Zukunft gemäß Art. 7 Abs. 3 DSGVO</li>
+  </ul>
+  <p>Da die App-Daten ausschließlich lokal auf deinem Gerät verarbeitet werden, kannst du sie direkt in der App, über die iOS-Berechtigungen oder durch Löschen der App kontrollieren und entfernen. Zur Ausübung deiner Rechte kannst du dich jederzeit an <a href="mailto:webvitalsoftware@gmail.com">webvitalsoftware@gmail.com</a> wenden.</p>
+
+  <h2>§ 17 Automatisierte Entscheidungsfindung</h2>
+  <p>Eine automatisierte Entscheidungsfindung einschließlich Profiling im Sinne von Art. 22 DSGVO findet nicht statt.</p>
+
+  <h2>§ 18 Beschwerderecht</h2>
+  <p>Du hast das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren. Zuständig kann insbesondere die Aufsichtsbehörde deines Wohnorts oder die für den Verantwortlichen zuständige Aufsichtsbehörde sein.</p>
+  <p>
+    Landesbeauftragter für den Datenschutz und die Informationsfreiheit Baden-Württemberg<br>
+    Lautenschlagerstraße 20<br>
+    70173 Stuttgart<br>
+    <a href="https://www.baden-wuerttemberg.datenschutz.de" target="_blank" rel="noopener">https://www.baden-wuerttemberg.datenschutz.de</a>
+  </p>
+
+  <h2>§ 19 Änderungen dieser Datenschutzerklärung</h2>
+  <p>Wir behalten uns vor, diese Datenschutzerklärung anzupassen, wenn sich die App, eingebundene Dienste oder rechtliche Anforderungen ändern. Die jeweils aktuelle Version ist unter dieser URL abrufbar.</p>
+  <p><strong>Stand / zuletzt geändert:</strong> 7. Dezember 2026</p>
+
+  <hr style="margin-top:48px; border:none; border-top:1px solid var(--border);">
+  <p style="margin-top:16px;"><a href="impressum.html">Impressum</a></p>
+
 </main>
 </body>
 </html>
